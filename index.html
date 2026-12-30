@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy Birthday Isha Jainn 🌌✨</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            hand: ['Caveat', 'cursive'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            night: '#050816',
+            space: '#0B1026',
+            aurora: '#2DD4BF',
+            emeraldGlow: '#34D399',
+            violetGlow: '#A78BFA',
+            moon: '#FEF3C7',
+            star: '#F8FAFC',
+            mutedStar: '#CBD5E1',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100vw;
+      height: 100vh;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #F8FAFC;
+      background-color: #050816;
+      user-select: none;
+    }
+
+    /* Animated Aurora Borealis & Deep Space Sky */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse at 20% 20%, rgba(45, 212, 191, 0.28) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 15%, rgba(167, 139, 250, 0.28) 0%, transparent 48%),
+        radial-gradient(ellipse at 50% 85%, rgba(52, 211, 153, 0.18) 0%, transparent 52%),
+        radial-gradient(ellipse at 15% 80%, rgba(56, 189, 248, 0.18) 0%, transparent 45%),
+        linear-gradient(180deg, #040712 0%, #091029 52%, #0C1A2E 100%);
+      background-size: 160% 160%;
+      animation: auroraFlow 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes auroraFlow {
+      0% { background-position: 0% 0%; }
+      50% { background-position: 100% 30%; }
+      100% { background-position: 30% 100%; }
+    }
+
+    /* Drifting Northern Lights Ribbons */
+    .aurora-ribbon {
+      position: fixed;
+      top: -10%;
+      left: -20%;
+      width: 140%;
+      height: 60%;
+      background: linear-gradient(90deg, transparent, rgba(45, 212, 191, 0.2), rgba(167, 139, 250, 0.22), rgba(52, 211, 153, 0.18), transparent);
+      filter: blur(55px);
+      transform: rotate(-8deg);
+      pointer-events: none;
+      z-index: 1;
+      animation: ribbonWave 14s ease-in-out infinite alternate;
+    }
+
+    @keyframes ribbonWave {
+      0% { transform: rotate(-10deg) translateY(0) scaleX(1); opacity: 0.55; }
+      100% { transform: rotate(-4deg) translateY(40px) scaleX(1.1); opacity: 0.9; }
+    }
+
+    /* Twinkling Starfield Canvas */
+    #star-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* Dark Cosmic Glassmorphism */
+    .glass-card {
+      background: rgba(13, 20, 44, 0.72);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1.5px solid rgba(148, 163, 184, 0.28);
+      box-shadow:
+        0 26px 64px -16px rgba(45, 212, 191, 0.18),
+        0 10px 26px -8px rgba(0, 0, 0, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+    }
+
+    .glass-pill {
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(45, 212, 191, 0.35);
+      box-shadow: 0 8px 22px -6px rgba(45, 212, 191, 0.22);
+      color: #F8FAFC;
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+    }
+
+    .glass-pill:hover {
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 14px 28px -6px rgba(45, 212, 191, 0.36);
+    }
+
+    /* Tactile Aurora Buttons */
+    .btn-aurora {
+      background: linear-gradient(135deg, #2DD4BF 0%, #818CF8 100%);
+      color: #050816;
+      font-weight: 800;
+      box-shadow:
+        0 14px 30px -6px rgba(45, 212, 191, 0.45),
+        inset 0 2px 0 rgba(255, 255, 255, 0.5);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+    }
+
+    .btn-aurora:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow:
+        0 20px 36px -6px rgba(129, 140, 248, 0.55),
+        inset 0 2px 0 rgba(255, 255, 255, 0.6);
+    }
+
+    .btn-aurora:active {
+      transform: translateY(1px) scale(0.98);
+    }
+
+    .btn-soft {
+      background: rgba(30, 41, 59, 0.85);
+      color: #E2E8F0;
+      border: 1.5px solid rgba(148, 163, 184, 0.4);
+      box-shadow: 0 10px 24px -6px rgba(0, 0, 0, 0.4);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s ease;
+    }
+
+    /* Full-Screen Stage Transitions */
+    .stage-view {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 4.5rem 1rem 1.75rem;
+      z-index: 10;
+      opacity: 0;
+      pointer-events: none;
+      transform: scale(0.94) translateY(22px);
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+      overflow-y: auto;
+    }
+
+    .stage-view.active {
+      opacity: 1;
+      pointer-events: auto;
+      transform: scale(1) translateY(0);
+    }
+
+    /* Floating Moon / Birthday Orbit Animation */
+    .hero-moon {
+      animation: moonFloat 4.2s ease-in-out infinite;
+      filter: drop-shadow(0 0 38px rgba(254, 243, 199, 0.45));
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .hero-moon:hover {
+      transform: scale(1.08) rotate(5deg);
+    }
+
+    @keyframes moonFloat {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-14px) rotate(2deg); }
+    }
+
+    /* Cosmic Polaroid Frame Styling (Stage 3) */
+    .polaroid-card {
+      background: rgba(15, 23, 42, 0.92);
+      padding: 12px 12px 16px 12px;
+      border-radius: 1.25rem;
+      box-shadow:
+        0 18px 38px -10px rgba(0, 0, 0, 0.6),
+        0 0 22px -6px rgba(45, 212, 191, 0.32);
+      border: 1.5px solid rgba(45, 212, 191, 0.38);
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+    }
+
+    .polaroid-card:hover {
+      transform: translateY(-6px) rotate(0deg) !important;
+      box-shadow: 0 24px 46px -10px rgba(167, 139, 250, 0.4);
+    }
+
+    /* Care Bento Cards (Stage 4) */
+    .care-bento {
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(18px);
+      border: 1.5px solid rgba(148, 163, 184, 0.25);
+      box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.5);
+      transition: all 0.38s cubic-bezier(0.34, 1.56, 0.64, 1);
+      cursor: pointer;
+    }
+
+    .care-bento:hover {
+      transform: translateY(-6px);
+      border-color: rgba(45, 212, 191, 0.6);
+    }
+
+    .care-bento.flipped {
+      background: rgba(17, 24, 54, 0.94);
+      border-color: #2DD4BF;
+      box-shadow: 0 22px 44px -10px rgba(45, 212, 191, 0.28);
+    }
+
+    /* Custom Range Slider (Stage 5) */
+    input[type="range"].mood-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 14px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #818CF8 0%, #2DD4BF 55%, #FDE047 100%);
+      outline: none;
+      box-shadow: inset 0 2px 4px rgba(0,0,0,0.4);
+    }
+
+    input[type="range"].mood-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #FEF3C7;
+      border: 4px solid #2DD4BF;
+      box-shadow: 0 0 18px rgba(45, 212, 191, 0.75);
+      cursor: pointer;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    input[type="range"].mood-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.16);
+    }
+
+    /* Flying Virtual Boost Emoji */
+    @keyframes flyTreat {
+      0% { opacity: 1; transform: translateY(0) scale(0.7) rotate(0deg); }
+      100% { opacity: 0; transform: translateY(-220px) scale(1.6) rotate(25deg); }
+    }
+
+    .flying-treat {
+      position: fixed;
+      font-size: 2.4rem;
+      pointer-events: none;
+      z-index: 50;
+      animation: flyTreat 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Morph Pop Animation */
+    @keyframes popMorph {
+      0% { transform: scale(1) rotate(0deg); }
+      35% { transform: scale(0.85) rotate(-6deg); }
+      70% { transform: scale(1.12) rotate(4deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+
+    .animate-morph {
+      animation: popMorph 0.46s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    /* Cosmic VIP Boarding Pass */
+    .vip-ticket {
+      background: linear-gradient(135deg, rgba(13, 20, 44, 0.94) 0%, rgba(20, 32, 58, 0.96) 100%);
+      border: 2px dashed #2DD4BF;
+    }
+
+    .wish-chip {
+      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .wish-chip.selected {
+      background: linear-gradient(135deg, #2DD4BF 0%, #818CF8 100%);
+      color: #050816;
+      border-color: transparent;
+      transform: scale(1.03);
+      box-shadow: 0 10px 22px -6px rgba(45, 212, 191, 0.46);
+    }
+
+    @keyframes stampSlam {
+      0% { opacity: 0; transform: scale(2.1) rotate(-14deg); }
+      75% { opacity: 1; transform: scale(0.96) rotate(-4deg); }
+      100% { opacity: 1; transform: scale(1) rotate(-2deg); }
+    }
+
+    .stamp-slam {
+      animation: stampSlam 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+  </style>
+</head>
+<body>
+  <!-- Toast Notification Pill -->
+  <div id="toast-pill" class="fixed top-16 left-1/2 -translate-x-1/2 z-40 glass-pill px-4 py-2 rounded-full text-xs font-bold text-star opacity-0 -translate-y-2 transition-all duration-300 pointer-events-none">
+    <span id="toast-msg"></span>
+  </div>
+
+  <!-- Full-Viewport Animated Aurora Background & Starfield -->
+  <div class="aurora-bg"></div>
+  <div class="aurora-ribbon"></div>
+  <canvas id="star-canvas"></canvas>
+
+  <!-- Top Navigation Chrome: Back Button, 8-Stage Progress Bar & Sound Toggle -->
+  <header class="fixed top-0 left-0 right-0 z-30 px-4 sm:px-8 py-3.5 flex items-center justify-between pointer-events-none">
+    <!-- Working Back Button -->
+    <div class="w-24 sm:w-36 pointer-events-auto">
+      <button id="back-btn" onclick="prevStage()" class="hidden glass-pill px-4 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 cursor-pointer">
+        <span>←</span>
+        <span>Back</span>
+      </button>
+    </div>
+
+    <!-- 8-Stage Progress Pill -->
+    <div class="glass-pill px-3.5 sm:px-5 py-2 rounded-full flex items-center gap-2 sm:gap-3 pointer-events-auto">
+      <span id="stage-emoji" class="text-sm sm:text-base">🌙</span>
+      <div class="flex items-center gap-1 sm:gap-1.5" id="progress-dots">
+        <span class="dot w-5 h-2 rounded-full bg-aurora transition-all duration-300"></span>
+        <span class="dot w-2 h-2 rounded-full bg-slate-500/50 transition-all duration-300"></span>
+        <span class="dot w-2 h-2 rounded-full bg-slate-500/50 transition-all duration-300"></span>
+        <span class="dot w-2 h-2 rounded-full bg-slate-500/50 transition-all duration-300"></span>
+        <span class="dot w-2 h-2 rounded-full bg-slate-500/50 transition-all duration-300"></span>
+        <span class="dot w-2 h-2 rounded-full bg-slate-500/50 transition-all duration-300"></span>
+        <span class="dot w-2 h-2 rounded-full bg-slate-500/50 transition-all duration-300"></span>
+        <span class="dot w-2 h-2 rounded-full bg-slate-500/50 transition-all duration-300"></span>
+      </div>
+      <span id="stage-counter" class="text-xs font-extrabold text-aurora">1/8</span>
+    </div>
+
+    <!-- Sound Chime Toggle -->
+    <div class="w-24 sm:w-36 flex justify-end items-center gap-1.5 pointer-events-auto">
+      <button onclick="handleSecretLogTap()" title="Starlight" class="glass-pill w-8 h-8 rounded-full text-xs flex items-center justify-center cursor-pointer opacity-80 hover:opacity-100">
+        ✨
+      </button>
+      <button onclick="toggleSound()" class="glass-pill px-3.5 py-2 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 cursor-pointer">
+        <span id="sound-icon">🔊</span>
+        <span class="hidden sm:inline" id="sound-label">Chimes On</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Secret Session Log Modal (3-tap ✨ in top-right corner) -->
+  <div id="creator-log-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="glass-card w-full max-w-2xl max-h-[85vh] rounded-[2rem] p-6 sm:p-8 flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between pb-4 border-b border-aurora/20">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-aurora">Session Activity Log</span>
+          <h3 class="font-serif text-2xl font-bold text-star">Ishaa's Birthday Clicks & Replies 🌌</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="copyFullActivityLog()" class="btn-aurora px-4 py-2 rounded-full text-xs cursor-pointer">
+            📋 Copy Report
+          </button>
+          <button onclick="closeCreatorModal()" class="glass-pill w-9 h-9 rounded-full font-bold cursor-pointer">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <div id="log-summary-pills" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 my-4 text-center">
+        <div class="bg-slate-900/85 rounded-2xl p-2.5 border border-aurora/20">
+          <p class="text-[11px] font-bold text-mutedStar">Latest Stage</p>
+          <p id="stat-stage" class="text-sm font-extrabold text-aurora">Stage 1/8</p>
+        </div>
+        <div class="bg-slate-900/85 rounded-2xl p-2.5 border border-aurora/20">
+          <p class="text-[11px] font-bold text-mutedStar">Adventure Fuel</p>
+          <p id="stat-energy" class="text-sm font-extrabold text-moon">40%</p>
+        </div>
+        <div class="bg-slate-900/85 rounded-2xl p-2.5 border border-aurora/20">
+          <p class="text-[11px] font-bold text-mutedStar">Birthday Wish</p>
+          <p id="stat-wish" class="text-xs font-extrabold text-star truncate">Chasing Northern Lights Trip 🌌</p>
+        </div>
+        <div class="bg-slate-900/85 rounded-2xl p-2.5 border border-aurora/20">
+          <p class="text-[11px] font-bold text-mutedStar">Total Clicks</p>
+          <p id="stat-count" class="text-sm font-extrabold text-emeraldGlow">0</p>
+        </div>
+      </div>
+
+      <div id="log-entries-list" class="flex-1 overflow-y-auto space-y-2.5 pr-1 text-left">
+        <p class="text-xs text-mutedStar text-center py-8">No clicks recorded yet.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hidden File Input for Swapping Isha's Photos -->
+  <input type="file" id="photo-uploader" accept="image/*" multiple class="hidden" onchange="handlePhotoUpload(event)" />
+
+  <!-- =========================================================
+       STAGE 1: OPENING AURORA & MOON BIRTHDAY SKY FOR ISHA
+  ========================================================== -->
+  <section id="stage-1" class="stage-view active">
+    <div class="w-full max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+      <!-- Interactive Glowing Moon & Orbiting Stars SVG -->
+      <div class="lg:col-span-5 flex flex-col items-center justify-center">
+        <div onclick="tapHeroMoon()" class="hero-moon cursor-pointer relative flex items-center justify-center">
+          <div class="absolute w-56 h-56 sm:w-64 sm:h-64 rounded-full bg-gradient-to-tr from-teal-400/35 via-indigo-400/30 to-amber-200/35 blur-2xl"></div>
+          <svg class="w-48 h-48 sm:w-64 sm:h-64 relative z-10" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="moonGrad" x1="50" y1="30" x2="180" y2="190" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFFBEB"/>
+                <stop offset="0.55" stop-color="#FDE68A"/>
+                <stop offset="1" stop-color="#F59E0B"/>
+              </linearGradient>
+              <linearGradient id="orbitGrad" x1="20" y1="120" x2="220" y2="120" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2DD4BF" stop-opacity="0.2"/>
+                <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.85"/>
+                <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.2"/>
+              </linearGradient>
+            </defs>
+            <!-- Tilted Orbit Ring -->
+            <ellipse cx="120" cy="120" rx="102" ry="34" transform="rotate(-18 120 120)" stroke="url(#orbitGrad)" stroke-width="2.5" stroke-dasharray="6 6"/>
+            <!-- Full Glowing Crescent Moon -->
+            <path d="M138 42C94 42 58 78 58 122C58 166 94 202 138 202C160 202 180 193 194 178C184 182 173 184 162 184C119 184 85 150 85 107C85 78 100 53 123 40C128 41 133 42 138 42Z" fill="url(#moonGrad)"/>
+            <!-- Tiny Orbiting Sparkles -->
+            <circle cx="38" cy="144" r="5" fill="#2DD4BF"/>
+            <circle cx="204" cy="96" r="6" fill="#A78BFA"/>
+            <text x="150" y="64" font-size="22">✨</text>
+            <text x="36" y="72" font-size="20">🌌</text>
+            <text x="172" y="160" font-size="20">🪐</text>
+          </svg>
+        </div>
+        <span class="mt-2 text-xs font-bold text-aurora glass-pill px-4 py-1 rounded-full">
+          Tap the moon for a starlight wish ✨
+        </span>
+      </div>
+
+      <!-- Opening Birthday Headline & CTA -->
+      <div class="lg:col-span-7 text-center lg:text-left px-2">
+        <div class="inline-flex items-center gap-2 glass-pill px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold text-aurora mb-4">
+          <span>🎂 Happy Birthday</span>
+          <span>•</span>
+          <span>To My Bestie Under The Stars</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-6xl font-extrabold text-star leading-[1.12] mb-4">
+          Happy Birthday, <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-300 via-emerald-300 to-purple-300">Isha Jainn</span> ✨
+        </h1>
+
+        <p class="text-lg sm:text-2xl font-semibold text-moon mb-3">
+          My dear bestie Ishaa — today the whole universe is celebrating you!
+        </p>
+
+        <p class="text-sm sm:text-base text-mutedStar leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+          I built a little Aurora Borealis & stargazing galaxy just for your birthday—for the kindest soul, the bravest runner & trekker, and the one who always sees past my dumbness and cares for me.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+          <button onclick="openGalaxyBox()" class="btn-aurora px-8 py-4 rounded-full text-lg sm:text-xl flex items-center gap-3 cursor-pointer">
+            <span>Enter Your Galaxy, Ishaa</span>
+            <span class="text-xl">🌌</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 2: PLAYFUL YES-ONLY QUESTION #1
+  ========================================================== -->
+  <section id="stage-2" class="stage-view">
+    <div class="w-full max-w-3xl mx-auto glass-card rounded-[2.25rem] p-7 sm:p-12 text-center relative overflow-visible">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/25 border border-violetGlow/40 text-violetGlow text-xs sm:text-sm font-bold mb-5">
+        <span>🔭 Cosmic Truth Check</span>
+      </div>
+
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold text-star leading-tight mb-4">
+        Admit it: you're the brightest star in this whole galaxy today — and you're stuck with me as your dumbest bestie! 🌙😄
+      </h2>
+
+      <p id="dodge-status" class="text-base sm:text-lg font-bold text-aurora min-h-[28px] mb-8 transition-all">
+        Try clicking the second button if you can catch it 😜
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-5 min-h-[120px] relative">
+        <!-- Growing Yes Button -->
+        <button id="never-btn" onclick="goToStage(3, true)" class="btn-aurora px-8 py-4 rounded-full text-base sm:text-lg cursor-pointer z-20 transition-transform duration-300">
+          100% Yes, happy birthday to me! ✨
+        </button>
+
+        <!-- Dodging Button -->
+        <button id="dodge-btn"
+                onmouseenter="dodgeButton()"
+                ontouchstart="dodgeButton(event)"
+                onclick="handleDodgeClick()"
+                class="btn-soft px-7 py-4 rounded-full font-bold text-base sm:text-lg cursor-pointer z-20 transition-transform duration-300">
+          Nope, I'm too humble!
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 3: INTERACTIVE STARLIGHT PHOTO SURPRISE BOXES
+  ========================================================== -->
+  <section id="stage-3" class="stage-view">
+    <div class="w-full max-w-6xl mx-auto flex flex-col items-center">
+      <!-- Header & Optional Photo Uploader Bar -->
+      <div class="text-center mb-5 max-w-3xl">
+        <div class="inline-flex flex-wrap items-center justify-center gap-2 mb-2">
+          <span class="px-4 py-1 rounded-full bg-teal-500/20 border border-aurora/40 text-aurora text-xs sm:text-sm font-bold">
+            📸 Ishaa's Constellation of Memories
+          </span>
+          <button onclick="triggerPhotoPicker()" class="glass-pill px-3.5 py-1 rounded-full text-xs font-bold flex items-center gap-1.5 cursor-pointer hover:text-aurora">
+            <span>🖼️</span>
+            <span id="upload-btn-label">Swap Photos (Optional)</span>
+          </button>
+        </div>
+
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-star mb-1.5">
+          Tap to Reveal Your Birthday Frames 🎁✨
+        </h2>
+        <p class="text-xs sm:text-sm text-mutedStar">
+          Open all three stars to light up your Polaroid constellation
+        </p>
+      </div>
+
+      <!-- 3 Interactive Surprise Star Boxes -> Polaroid Frames -->
+      <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-7 mb-7">
+        <!-- Box 1 -->
+        <div class="flex flex-col items-center">
+          <div id="photo-box-0" onclick="unwrapPhotoBox(0)" class="w-full h-[270px] glass-card rounded-[2rem] p-6 flex flex-col items-center justify-center text-center cursor-pointer hover:scale-[1.03] transition-transform group">
+            <div class="text-6xl sm:text-7xl mb-3 group-hover:scale-110 transition-transform">🌙</div>
+            <span class="px-4 py-1.5 rounded-full bg-teal-400 text-night text-xs font-extrabold shadow-md">
+              Tap to Open Star #1 ✨
+            </span>
+            <p class="text-xs text-mutedStar mt-2">Contains: Pure Light</p>
+          </div>
+
+          <div id="polaroid-0" class="hidden polaroid-card w-full -rotate-1">
+            <div onclick="triggerSinglePhotoPicker(0)" class="relative w-full h-48 rounded-xl overflow-hidden bg-gradient-to-br from-slate-800 via-teal-900 to-indigo-900 flex flex-col items-center justify-center cursor-pointer group">
+              <img id="photo-img-0" src="photo1.jpg" data-base="photo1" data-try="0" onerror="tryNextPhotoExt(this)" alt="Birthday Star Ishaa" class="w-full h-full object-cover" />
+              <div id="photo-art-0" class="hidden flex flex-col items-center justify-center p-4 text-center">
+                <span class="text-5xl mb-2">🌙✨</span>
+                <span class="text-xs font-bold text-night bg-aurora px-3 py-1 rounded-full shadow-sm">
+                  + Tap to add Isha's photo
+                </span>
+              </div>
+              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="bg-slate-900 text-aurora text-xs font-bold px-3 py-1.5 rounded-full border border-aurora/50">📷 Change Photo</span>
+              </div>
+            </div>
+            <p class="font-hand text-2xl sm:text-3xl font-bold text-moon text-center mt-2.5">
+              Moonlight & pure magic 🌙
+            </p>
+          </div>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="flex flex-col items-center">
+          <div id="photo-box-1" onclick="unwrapPhotoBox(1)" class="w-full h-[270px] glass-card rounded-[2rem] p-6 flex flex-col items-center justify-center text-center cursor-pointer hover:scale-[1.03] transition-transform group">
+            <div class="text-6xl sm:text-7xl mb-3 group-hover:scale-110 transition-transform">🏔️</div>
+            <span class="px-4 py-1.5 rounded-full bg-indigo-400 text-night text-xs font-extrabold shadow-md">
+              Tap to Open Star #2 ✨
+            </span>
+            <p class="text-xs text-mutedStar mt-2">Contains: Summit & Miles</p>
+          </div>
+
+          <div id="polaroid-1" class="hidden polaroid-card w-full rotate-1">
+            <div onclick="triggerSinglePhotoPicker(1)" class="relative w-full h-48 rounded-xl overflow-hidden bg-gradient-to-br from-indigo-900 via-purple-900 to-slate-900 flex flex-col items-center justify-center cursor-pointer group">
+              <img id="photo-img-1" src="photo2.jpg" data-base="photo2" data-try="0" onerror="tryNextPhotoExt(this)" alt="Trekking and running" class="w-full h-full object-cover" />
+              <div id="photo-art-1" class="hidden flex flex-col items-center justify-center p-4 text-center">
+                <span class="text-5xl mb-2">🏃‍♀️⛰️</span>
+                <span class="text-xs font-bold text-night bg-violetGlow px-3 py-1 rounded-full shadow-sm">
+                  + Tap to add Isha's photo
+                </span>
+              </div>
+              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="bg-slate-900 text-violetGlow text-xs font-bold px-3 py-1.5 rounded-full border border-violetGlow/50">📷 Change Photo</span>
+              </div>
+            </div>
+            <p class="font-hand text-2xl sm:text-3xl font-bold text-aurora text-center mt-2.5">
+              Chasing peaks & finish lines 🏃‍♀️
+            </p>
+          </div>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="flex flex-col items-center">
+          <div id="photo-box-2" onclick="unwrapPhotoBox(2)" class="w-full h-[270px] glass-card rounded-[2rem] p-6 flex flex-col items-center justify-center text-center cursor-pointer hover:scale-[1.03] transition-transform group">
+            <div class="text-6xl sm:text-7xl mb-3 group-hover:scale-110 transition-transform">🌌</div>
+            <span class="px-4 py-1.5 rounded-full bg-amber-300 text-night text-xs font-extrabold shadow-md">
+              Tap to Open Star #3 ✨
+            </span>
+            <p class="text-xs text-mutedStar mt-2">Contains: Aurora Dreams</p>
+          </div>
+
+          <div id="polaroid-2" class="hidden polaroid-card w-full -rotate-1">
+            <div onclick="triggerSinglePhotoPicker(2)" class="relative w-full h-48 rounded-xl overflow-hidden bg-gradient-to-br from-emerald-900 via-teal-900 to-slate-900 flex flex-col items-center justify-center cursor-pointer group">
+              <img id="photo-img-2" src="photo3.jpg" data-base="photo3" data-try="0" onerror="tryNextPhotoExt(this)" alt="Northern lights dreams" class="w-full h-full object-cover" />
+              <div id="photo-art-2" class="hidden flex flex-col items-center justify-center p-4 text-center">
+                <span class="text-5xl mb-2">🌌✈️</span>
+                <span class="text-xs font-bold text-night bg-amber-300 px-3 py-1 rounded-full shadow-sm">
+                  + Tap to add Isha's photo
+                </span>
+              </div>
+              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="bg-slate-900 text-moon text-xs font-bold px-3 py-1.5 rounded-full border border-moon/50">📷 Change Photo</span>
+              </div>
+            </div>
+            <p class="font-hand text-2xl sm:text-3xl font-bold text-violetGlow text-center mt-2.5">
+              One day, Northern Lights for real 🌌
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <button onclick="continueFromPhotos()" class="btn-aurora px-8 py-3.5 rounded-full text-base sm:text-lg flex items-center gap-2 cursor-pointer">
+        <span>Next Constellation</span>
+        <span>→</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 4: WHAT MAKES ISHA IRREPLACEABLE (3-CARD BENTO)
+  ========================================================== -->
+  <section id="stage-4" class="stage-view">
+    <div class="w-full max-w-6xl mx-auto flex flex-col items-center">
+      <div class="text-center mb-6 max-w-2xl">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-teal-500/20 border border-aurora/40 text-aurora text-xs sm:text-sm font-bold mb-2">
+          Written In The Stars 🌌
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-star mb-2">
+          Three reasons you're one in a trillion, Ishaa...
+        </h2>
+        <p class="text-sm sm:text-base text-mutedStar">
+          Tap each card to flip open what I appreciate most about you 👇
+        </p>
+      </div>
+
+      <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 mb-8">
+        <!-- Card 1 -->
+        <div onclick="flipCareCard(this, 0)" class="care-bento rounded-[2rem] p-6 sm:p-7 flex flex-col justify-between min-h-[225px]">
+          <div class="flex items-center justify-between">
+            <span class="text-3xl sm:text-4xl">🪐🤍</span>
+            <span class="bento-tag text-xs font-bold px-3.5 py-1 rounded-full bg-teal-400/20 text-aurora border border-aurora/40">Tap to flip</span>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-star mb-2">You see through my dumbness</h3>
+            <p class="bento-front text-sm text-mutedStar italic">
+              When I zone out or overthink everything...
+            </p>
+            <p class="bento-back hidden text-sm sm:text-base text-slate-100 leading-relaxed">
+              You know me so well that even when I zone out, overthink a million things, or act totally dumb, you don’t judge—you just care so deeply and gently bring me back to earth.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div onclick="flipCareCard(this, 1)" class="care-bento rounded-[2rem] p-6 sm:p-7 flex flex-col justify-between min-h-[225px]">
+          <div class="flex items-center justify-between">
+            <span class="text-3xl sm:text-4xl">🏃‍♀️⛰️</span>
+            <span class="bento-tag text-xs font-bold px-3.5 py-1 rounded-full bg-violet-400/20 text-violetGlow border border-violetGlow/40">Tap to flip</span>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-star mb-2">Unstoppable explorer</h3>
+            <p class="bento-front text-sm text-mutedStar italic">
+              Marathons, mountains & wanderlust...
+            </p>
+            <p class="bento-back hidden text-sm sm:text-base text-slate-100 leading-relaxed">
+              Whether you’re crushing a marathon, trekking up a trail, or planning your next trip under the stars, your energy and passion inspire me so much. May you conquer every summit!
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div onclick="flipCareCard(this, 2)" class="care-bento rounded-[2rem] p-6 sm:p-7 flex flex-col justify-between min-h-[225px]">
+          <div class="flex items-center justify-between">
+            <span class="text-3xl sm:text-4xl">🌙💛</span>
+            <span class="bento-tag text-xs font-bold px-3.5 py-1 rounded-full bg-amber-300/20 text-moon border border-moon/40">Tap to flip</span>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-star mb-2">Kindest heart in space</h3>
+            <p class="bento-front text-sm text-mutedStar italic">
+              Pure warmth, always...
+            </p>
+            <p class="bento-back hidden text-sm sm:text-base text-slate-100 leading-relaxed">
+              Your kindness is rare, Ishaa. Like the Aurora lighting up a dark sky, you make life calmer, brighter, and happier just by being in it. I love you so much, bestie.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <button onclick="continueFromCare()" class="btn-aurora px-8 py-4 rounded-full text-base sm:text-lg flex items-center gap-2 cursor-pointer">
+        <span>Charge Adventure Fuel</span>
+        <span>🚀</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 5: MARATHON, TREK & STARGAZING FUEL METER
+  ========================================================== -->
+  <section id="stage-5" class="stage-view">
+    <div class="w-full max-w-3xl mx-auto glass-card rounded-[2.25rem] p-7 sm:p-11 text-center">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-amber-400/20 border border-moon/40 text-moon text-xs sm:text-sm font-bold mb-4">
+        🚀 Birthday Adventure Fuel Station
+      </span>
+
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold text-star mb-3">
+        How's Ishaa's birthday energy? 🌙
+      </h2>
+
+      <!-- Dynamic Mood Reaction Display -->
+      <div class="my-5 p-5 rounded-3xl bg-slate-900/75 border border-aurora/25 shadow-inner">
+        <div id="mood-emoji" class="text-5xl sm:text-6xl mb-2 transition-transform duration-300">🌙</div>
+        <p id="mood-title" class="font-bold text-lg sm:text-xl text-aurora mb-1">
+          Fuel at 40% — Cozy Stargazing Mode!
+        </p>
+        <p id="mood-note" class="text-xs sm:text-sm text-mutedStar">
+          Slide the bar or tap the cosmic boosts below to reach full Aurora power!
+        </p>
+      </div>
+
+      <!-- Interactive Slider -->
+      <div class="px-2 sm:px-6 mb-6">
+        <input id="energy-slider" type="range" min="10" max="100" value="40" oninput="updateEnergyMeter(this.value)" class="mood-slider" />
+        <div class="flex justify-between text-xs font-bold text-mutedStar mt-2">
+          <span>🌙 Calm Moonlight</span>
+          <span>🏃‍♀️ Marathon Ready</span>
+          <span>🌌 Full Aurora Magic!</span>
+        </div>
+      </div>
+
+      <!-- Virtual Cosmic Booster Buttons -->
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-7">
+        <button onclick="sendCareBoost('🏃‍♀️', 'New Marathon PR Unlocked! +25% Fuel')" class="glass-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 cursor-pointer">
+          <span>🏃‍♀️</span> <span>Marathon Boost</span>
+        </button>
+        <button onclick="sendCareBoost('🌌', 'Aurora Borealis Sky Activated! +25% Fuel')" class="glass-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 cursor-pointer">
+          <span>🌌</span> <span>Northern Lights</span>
+        </button>
+        <button onclick="sendCareBoost('⛰️', 'Epic Trek & Passport Stamp! +30% Fuel')" class="glass-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5 cursor-pointer">
+          <span>⛰️</span> <span>Trek & Travel</span>
+        </button>
+      </div>
+
+      <button onclick="goToStage(6, true)" class="btn-aurora px-8 py-3.5 rounded-full text-base sm:text-lg flex items-center gap-2 mx-auto cursor-pointer">
+        <span>Blast Off To Next Stage</span>
+        <span>→</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 6: PLAYFUL YES-ONLY QUESTION #2
+  ========================================================== -->
+  <section id="stage-6" class="stage-view">
+    <div class="w-full max-w-3xl mx-auto glass-card rounded-[2.25rem] p-7 sm:p-12 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/25 border border-violetGlow/40 text-violetGlow text-xs sm:text-sm font-bold mb-5">
+        <span>🤝 Intergalactic Bestie Pact</span>
+      </div>
+
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold text-star leading-tight mb-4">
+        Promise you'll keep chasing your wildest treks, marathons, and Northern Lights dreams — while still tolerating me zoning out?
+      </h2>
+
+      <p id="stage6-hint" class="text-base sm:text-lg text-mutedStar mb-8">
+        Try tapping the second button if you dare 😜✨
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-5">
+        <button onclick="goToStage(7, true)" class="btn-aurora px-8 py-4 rounded-full text-base sm:text-lg cursor-pointer">
+          Yes, I promise! 🌌
+        </button>
+
+        <button id="morph-no-btn"
+                onmouseenter="transformNoToYes()"
+                onclick="handleMorphNoClick()"
+                class="btn-soft px-8 py-4 rounded-full font-bold text-base sm:text-lg cursor-pointer">
+          No, you zone out too much 😂
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 7: HEARTFELT BIRTHDAY LETTER & DIRECT REPLY BOX
+  ========================================================== -->
+  <section id="stage-7" class="stage-view">
+    <div class="w-full max-w-3xl mx-auto glass-card rounded-[2.25rem] p-6 sm:p-10 relative">
+      <div class="flex items-center justify-between mb-3">
+        <span class="px-4 py-1.5 rounded-full bg-teal-500/20 border border-aurora/40 text-aurora text-xs sm:text-sm font-bold">
+          💌 Straight From My Heart
+        </span>
+        <span class="text-2xl">🎂</span>
+      </div>
+
+      <h2 class="font-serif text-2xl sm:text-4xl font-bold text-star leading-snug mb-3">
+        Happy Birthday, my dear Ishaa. Thank you for always being there for me.
+      </h2>
+
+      <div class="space-y-3 text-sm sm:text-base text-slate-200 leading-relaxed mb-5">
+        <p>
+          I love you so much, <strong class="text-aurora">Isha</strong>. You are genuinely one of the kindest souls I’ve ever met. Thank you for knowing me so well, for laughing through my dumbness, and for caring so deeply every single time I used to zone out or overthink everything.
+        </p>
+        <p>
+          On your birthday today, I wish you starry skies, full moons, fast marathon miles, breathtaking treks, stamp-filled passports, and that one unforgettable night watching the <strong class="text-moon">Aurora Borealis</strong> dance right above you.
+        </p>
+      </div>
+
+      <!-- Interactive Reply Box -->
+      <div class="bg-slate-900/75 rounded-2xl p-4 border border-aurora/30 mb-5">
+        <label for="appuu-reply-input" class="block text-xs sm:text-sm font-bold text-star mb-2">
+          Make a birthday wish or drop a note back to me, Ishaa 💌
+        </label>
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <textarea id="appuu-reply-input" rows="2" placeholder="Write your birthday wish or next destination here... 🌌" class="flex-1 rounded-xl border border-slate-600 bg-slate-950/80 px-3.5 py-2.5 text-sm text-star placeholder-slate-400 focus:outline-none focus:border-aurora resize-none"></textarea>
+          <button onclick="submitAppuuNote()" class="btn-aurora px-5 py-2.5 rounded-xl text-xs sm:text-sm whitespace-nowrap cursor-pointer">
+            Save Wish 💌
+          </button>
+        </div>
+        <p id="reply-saved-badge" class="hidden text-xs font-bold text-emeraldGlow mt-2">
+          ✅ Saved! Hit "Send Summary" on the next page to send it straight to my WhatsApp 🌌
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-3 border-t border-slate-700/60">
+        <p class="font-hand text-2xl sm:text-3xl font-bold text-moon">
+          Happy Birthday, bestie — shine forever 🤍
+        </p>
+        <button onclick="goToStage(8, true)" class="btn-aurora px-7 py-3.5 rounded-full text-sm sm:text-base flex items-center gap-2 cursor-pointer">
+          <span>Claim Birthday Pass</span>
+          <span>🎟️</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 8: COSMIC BIRTHDAY BOARDING PASS & WISH TICKET
+  ========================================================== -->
+  <section id="stage-8" class="stage-view">
+    <div class="w-full max-w-4xl mx-auto vip-ticket rounded-[2.25rem] p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="px-4 py-1.5 rounded-full bg-aurora text-night text-xs sm:text-sm font-extrabold tracking-wide uppercase shadow-sm">
+          🎟️ Isha Jainn's Birthday Boarding Pass
+        </span>
+        <span class="text-xs font-bold text-moon bg-slate-900/90 border border-moon/40 px-3 py-1 rounded-full">
+          First Class • Destination: Everywhere
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7">
+          <h2 class="font-serif text-3xl sm:text-4xl font-extrabold text-star mb-2">
+            Pick Your Birthday Wish, Ishaa ✨
+          </h2>
+          <p class="text-xs sm:text-sm text-mutedStar mb-5">
+            Select your favorite treat below, stamp your boarding pass, and tap "Send Summary" so I can grant it!
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+            <button onclick="chooseWish(this, 'Chasing Northern Lights Trip 🌌')" class="wish-chip selected text-left p-3.5 rounded-2xl bg-slate-900/80 border border-slate-600 text-xs sm:text-sm font-bold flex items-center gap-2.5 cursor-pointer">
+              <span class="text-xl">🌌</span> <span>Northern Lights Manifest</span>
+            </button>
+            <button onclick="chooseWish(this, 'Birthday Dinner & Cake Treat 🎂')" class="wish-chip text-left p-3.5 rounded-2xl bg-slate-900/80 border border-slate-600 text-xs sm:text-sm font-bold text-star flex items-center gap-2.5 cursor-pointer">
+              <span class="text-xl">🎂</span> <span>Birthday Dinner & Cake</span>
+            </button>
+            <button onclick="chooseWish(this, 'Epic Trek / Stargazing Night ⛰️')" class="wish-chip text-left p-3.5 rounded-2xl bg-slate-900/80 border border-slate-600 text-xs sm:text-sm font-bold text-star flex items-center gap-2.5 cursor-pointer">
+              <span class="text-xl">⛰️</span> <span>Epic Trek & Stargazing</span>
+            </button>
+            <button onclick="chooseWish(this, 'Anything You Want — Bestie Privilege ✨')" class="wish-chip text-left p-3.5 rounded-2xl bg-slate-900/80 border border-slate-600 text-xs sm:text-sm font-bold text-star flex items-center gap-2.5 cursor-pointer">
+              <span class="text-xl">✨</span> <span>Anything — Bestie Privilege</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Stamp & Claim Area -->
+        <div class="lg:col-span-5 flex flex-col justify-between bg-slate-900/85 rounded-3xl p-5 border border-aurora/30 text-center">
+          <div class="mb-3">
+            <p class="text-xs uppercase tracking-wider font-bold text-mutedStar mb-1">Selected Wish</p>
+            <p id="selected-wish-display" class="font-serif text-xl font-bold text-aurora">
+              Chasing Northern Lights Trip 🌌
+            </p>
+            <p class="text-xs font-semibold text-moon mt-1.5">
+              Happy Birthday Ishaa! Wishing you moons, stars & magic ✨
+            </p>
+          </div>
+
+          <div id="stamp-box" class="hidden mb-3 p-3 rounded-2xl bg-emerald-500/20 border-2 border-emeraldGlow">
+            <p class="font-bold text-emeraldGlow text-sm">
+              ✅ BOARDING PASS STAMPED!
+            </p>
+            <p class="text-xs text-slate-200 mt-0.5">
+              Tap "Send Summary" below to send your wish & note to me!
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <button onclick="stampWishPass()" class="btn-aurora w-full py-3.5 px-5 rounded-full text-sm sm:text-base cursor-pointer">
+              Stamp & Lock In Wish 🎆
+            </button>
+            <div class="flex gap-2">
+              <button onclick="shareSummaryWhatsApp()" class="glass-pill flex-1 py-2.5 px-3 rounded-full text-xs font-bold text-emeraldGlow cursor-pointer">
+                💬 Send Summary
+              </button>
+              <button onclick="copyWishText()" class="glass-pill flex-1 py-2.5 px-3 rounded-full text-xs font-bold cursor-pointer">
+                📋 Copy Text
+              </button>
+              <button onclick="restartJourney()" class="glass-pill py-2.5 px-3 rounded-full text-xs font-bold cursor-pointer">
+                ↺
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    /* =========================================================
+       TWINKLING STARFIELD CANVAS
+    ========================================================== */
+    (function initStars() {
+      const canvas = document.getElementById("star-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      let stars = [];
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        stars = Array.from({ length: 140 }, () => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.8 + 0.3,
+          a: Math.random(),
+          da: (Math.random() * 0.015 + 0.004) * (Math.random() > 0.5 ? 1 : -1)
+        }));
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        stars.forEach((s) => {
+          s.a += s.da;
+          if (s.a > 1 || s.a < 0.15) s.da *= -1;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 255, 255, ${s.a.toFixed(2)})`;
+          ctx.fill();
+        });
+        requestAnimationFrame(draw);
+      }
+
+      window.addEventListener("resize", resize);
+      resize();
+      draw();
+    })();
+
+    /* =========================================================
+       SMART IMAGE EXTENSION FALLBACK (.jpg, .jpeg, .jpg.jpeg, .JPG)
+    ========================================================== */
+    const photoExtensions = [".jpeg", ".jpg.jpeg", ".JPG", ".JPEG", ".png"];
+    function tryNextPhotoExt(imgEl) {
+      const base = imgEl.getAttribute("data-base");
+      let attempt = parseInt(imgEl.getAttribute("data-try") || "0", 10);
+      if (base && attempt < photoExtensions.length) {
+        imgEl.setAttribute("data-try", String(attempt + 1));
+        imgEl.src = base + photoExtensions[attempt];
+      } else {
+        imgEl.onerror = null;
+        imgEl.classList.add("hidden");
+        const slotIdx = imgEl.id.replace("photo-img-", "");
+        const art = document.getElementById(`photo-art-${slotIdx}`);
+        if (art) art.classList.remove("hidden");
+      }
+    }
+
+    /* =========================================================
+       GLOBAL STATE & LOCAL ACTIVITY LOG
+    ========================================================== */
+    let currentStage = 1;
+    const totalStages = 8;
+    let soundOn = true;
+    let audioCtx = null;
+    let secretTapCount = 0;
+    let secretTapTimer = null;
+    let liveEvents = [];
+
+    // Stage 2 Dodging Button State
+    let dodgeAttempts = 0;
+    let dodgeConverted = false;
+    const dodgeLines = [
+      "Nice try, birthday girl 🌙😜",
+      "That button orbited away! 🚀",
+      "Error 404: Humility disabled on your birthday!",
+      "Caught you! Just tap the glowing button ✨"
+    ];
+
+    // Stage 3 Photo Boxes State
+    const unwrappedBoxes = [false, false, false];
+    let targetPhotoSlot = null;
+
+    // Stage 4 Care Cards State
+    const flippedCare = [false, false, false];
+
+    // Stage 5 Energy State
+    let latestEnergy = 40;
+
+    // Stage 6 Morph State
+    let stage6Morphed = false;
+
+    // Stage 7 Reply State
+    let latestTypedReply = "";
+
+    // Stage 8 Wish State
+    let currentWish = "Chasing Northern Lights Trip 🌌";
+
+    const stageConfig = {
+      1: { emoji: "🌙", text: "1/8" },
+      2: { emoji: "🔭", text: "2/8" },
+      3: { emoji: "📸", text: "3/8" },
+      4: { emoji: "🌌", text: "4/8" },
+      5: { emoji: "🚀", text: "5/8" },
+      6: { emoji: "🤝", text: "6/8" },
+      7: { emoji: "💌", text: "7/8" },
+      8: { emoji: "🎟️", text: "8/8" }
+    };
+
+    function recordActivity(action, meta = {}) {
+      const entry = {
+        action,
+        meta,
+        stage: currentStage,
+        timeLabel: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })
+      };
+      liveEvents.push(entry);
+      renderCreatorLog();
+    }
+
+    /* =========================================================
+       SECRET SESSION LOG MODAL (3-TAP ON ✨ IN TOP RIGHT)
+    ========================================================== */
+    window.handleSecretLogTap = function() {
+      secretTapCount++;
+      clearTimeout(secretTapTimer);
+      secretTapTimer = setTimeout(() => {
+        secretTapCount = 0;
+      }, 1500);
+
+      if (secretTapCount >= 3) {
+        secretTapCount = 0;
+        document.getElementById("creator-log-modal").classList.remove("hidden");
+        renderCreatorLog();
+      }
+    };
+
+    window.closeCreatorModal = function() {
+      document.getElementById("creator-log-modal").classList.add("hidden");
+    };
+
+    function renderCreatorLog() {
+      const listEl = document.getElementById("log-entries-list");
+      if (!listEl) return;
+
+      document.getElementById("stat-count").textContent = liveEvents.length;
+      document.getElementById("stat-stage").textContent = `Stage ${currentStage}/8`;
+      document.getElementById("stat-energy").textContent = `${latestEnergy}%`;
+      document.getElementById("stat-wish").textContent = currentWish;
+
+      if (!liveEvents.length) {
+        listEl.innerHTML = `<p class="text-xs text-mutedStar text-center py-8">No clicks recorded yet.</p>`;
+        return;
+      }
+
+      listEl.innerHTML = liveEvents
+        .slice()
+        .reverse()
+        .map((ev) => {
+          const isReply = ev.meta && ev.meta.replyText;
+          return `
+            <div class="p-3 rounded-2xl ${isReply ? 'bg-teal-950/80 border-2 border-aurora' : 'bg-slate-900/80 border border-slate-700'}">
+              <div class="flex items-center justify-between text-xs mb-1">
+                <span class="font-extrabold text-star">${ev.action}</span>
+                <span class="text-mutedStar font-semibold">${ev.timeLabel || ''} • Stage ${ev.stage || 1}</span>
+              </div>
+              ${isReply ? `<p class="text-sm font-bold text-aurora mt-1">💬 "${ev.meta.replyText}"</p>` : ''}
+              ${ev.meta && ev.meta.detail ? `<p class="text-xs text-mutedStar">${ev.meta.detail}</p>` : ''}
+            </div>
+          `;
+        })
+        .join("");
+    }
+
+    window.copyFullActivityLog = function() {
+      const lines = liveEvents.map(
+        (ev) => `[${ev.timeLabel || ''}] (Stage ${ev.stage}) ${ev.action}${ev.meta?.replyText ? ' -> "' + ev.meta.replyText + '"' : ''}${ev.meta?.detail ? ' (' + ev.meta.detail + ')' : ''}`
+      );
+      const report = `Ishaa's Birthday Summary 🌌\nFuel: ${latestEnergy}% | Wish: ${currentWish}\n\n` + lines.join("\n");
+      copyToClipboardHelper(report, "📋 Session activity report copied!");
+    };
+
+    /* =========================================================
+       WEB AUDIO API SOUND CHIMES
+    ========================================================== */
+    function ensureAudio() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (AC) audioCtx = new AC();
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume();
+      }
+    }
+
+    function playSound(kind = "pop") {
+      if (!soundOn) return;
+      try {
+        ensureAudio();
+        if (!audioCtx) return;
+        const now = audioCtx.currentTime;
+
+        if (kind === "pop") {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(540, now);
+          osc.frequency.exponentialRampToValueAtTime(920, now + 0.12);
+          gain.gain.setValueAtTime(0.11, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.15);
+        } else if (kind === "boing") {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(620, now);
+          osc.frequency.exponentialRampToValueAtTime(320, now + 0.16);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.17);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.18);
+        } else if (kind === "chime") {
+          [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(freq, now + i * 0.06);
+            gain.gain.setValueAtTime(0.1, now + i * 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.06 + 0.38);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + i * 0.06);
+            osc.stop(now + i * 0.06 + 0.39);
+          });
+        }
+      } catch (e) {}
+    }
+
+    window.toggleSound = function() {
+      soundOn = !soundOn;
+      document.getElementById("sound-icon").textContent = soundOn ? "🔊" : "🔇";
+      document.getElementById("sound-label").textContent = soundOn ? "Chimes On" : "Muted";
+      if (soundOn) {
+        playSound("pop");
+        showToast("Cosmic chimes turned on! 🎵");
+      }
+    };
+
+    /* =========================================================
+       TOAST & AURORA CONFETTI UTILITIES
+    ========================================================== */
+    let toastTimeout = null;
+    function showToast(text) {
+      const pill = document.getElementById("toast-pill");
+      if (!pill) return;
+      document.getElementById("toast-msg").textContent = text;
+      pill.classList.remove("opacity-0", "-translate-y-2");
+      pill.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        pill.classList.remove("opacity-100", "translate-y-0");
+        pill.classList.add("opacity-0", "-translate-y-2");
+      }, 2400);
+    }
+
+    function burstConfetti(x = 0.5, y = 0.6, count = 48) {
+      if (typeof confetti === "function") {
+        confetti({
+          particleCount: count,
+          spread: 78,
+          origin: { x, y },
+          colors: ["#2DD4BF", "#A78BFA", "#FDE68A", "#34D399", "#FFFFFF"]
+        });
+      }
+    }
+
+    /* =========================================================
+       STAGE NAVIGATION & TOP CHROME
+    ========================================================== */
+    function syncTopChrome() {
+      const backBtn = document.getElementById("back-btn");
+      if (currentStage > 1) {
+        backBtn.classList.remove("hidden");
+      } else {
+        backBtn.classList.add("hidden");
+      }
+
+      document.getElementById("stage-emoji").textContent = stageConfig[currentStage].emoji;
+      document.getElementById("stage-counter").textContent = stageConfig[currentStage].text;
+
+      const dots = document.querySelectorAll("#progress-dots .dot");
+      dots.forEach((dot, idx) => {
+        if (idx + 1 === currentStage) {
+          dot.className = "dot w-5 h-2 rounded-full bg-aurora transition-all duration-300";
+        } else if (idx + 1 < currentStage) {
+          dot.className = "dot w-2 h-2 rounded-full bg-aurora/60 transition-all duration-300";
+        } else {
+          dot.className = "dot w-2 h-2 rounded-full bg-slate-500/50 transition-all duration-300";
+        }
+      });
+    }
+
+    window.goToStage = function(num, celebrate = false) {
+      if (num < 1 || num > totalStages) return;
+      playSound(celebrate ? "chime" : "pop");
+
+      document.querySelectorAll(".stage-view").forEach((s) => s.classList.remove("active"));
+      currentStage = num;
+      const target = document.getElementById(`stage-${num}`);
+      if (target) target.classList.add("active");
+
+      syncTopChrome();
+      recordActivity(`Moved to Stage ${num}/8`);
+      if (celebrate) burstConfetti(0.5, 0.55, 55);
+    };
+
+    window.prevStage = function() {
+      if (currentStage > 1) {
+        recordActivity("Clicked Back Button", { detail: `From Stage ${currentStage} to ${currentStage - 1}` });
+        goToStage(currentStage - 1, false);
+      }
+    };
+
+    /* =========================================================
+       STAGE 1 INTERACTIONS
+    ========================================================== */
+    window.tapHeroMoon = function() {
+      playSound("chime");
+      burstConfetti(0.35, 0.5, 45);
+      showToast("🌙 A shooting star wish just for Isha's birthday!");
+      recordActivity("Tapped Glowing Birthday Moon");
+    };
+
+    window.openGalaxyBox = function() {
+      playSound("chime");
+      burstConfetti(0.5, 0.55, 85);
+      recordActivity("Clicked 'Enter Your Galaxy, Ishaa'");
+      goToStage(2, false);
+    };
+
+    /* =========================================================
+       STAGE 2: DODGING BUTTON + GROWING YES BUTTON
+    ========================================================== */
+    window.dodgeButton = function(e) {
+      if (dodgeConverted) return;
+      if (e && e.cancelable) e.preventDefault();
+
+      playSound("boing");
+      const dodgeBtn = document.getElementById("dodge-btn");
+      const neverBtn = document.getElementById("never-btn");
+      const status = document.getElementById("dodge-status");
+
+      if (dodgeAttempts < 4) {
+        status.textContent = dodgeLines[dodgeAttempts];
+        dodgeAttempts++;
+        recordActivity("Tried clicking 'Nope, I'm too humble!'", { detail: `Dodge attempt #${dodgeAttempts}` });
+
+        const growScale = 1 + dodgeAttempts * 0.07;
+        neverBtn.style.transform = `scale(${growScale})`;
+
+        const maxX = Math.min(180, window.innerWidth * 0.28);
+        const maxY = Math.min(100, window.innerHeight * 0.15);
+        const rx = (Math.random() * 2 - 1) * maxX;
+        const ry = (Math.random() * 2 - 1) * maxY;
+        dodgeBtn.style.transform = `translate(${rx}px, ${ry}px)`;
+      } else {
+        dodgeConverted = true;
+        dodgeBtn.style.transform = "translate(0px, 0px)";
+        neverBtn.style.transform = "scale(1)";
+        dodgeBtn.className = "btn-aurora px-7 py-4 rounded-full text-base sm:text-lg cursor-pointer z-20 animate-morph";
+        dodgeBtn.textContent = "Okay fine, I shine bright! 🌌";
+        status.textContent = "Caught you! Both buttons celebrate you today ✨";
+        burstConfetti(0.5, 0.6, 50);
+        recordActivity("Converted dodging button into 'Okay fine, I shine bright! 🌌'");
+      }
+    };
+
+    window.handleDodgeClick = function() {
+      if (!dodgeConverted) {
+        dodgeButton();
+      } else {
+        recordActivity("Clicked 'Okay fine, I shine bright! 🌌'");
+        goToStage(3, true);
+      }
+    };
+
+    /* =========================================================
+       STAGE 3: PHOTO SURPRISE BOXES & UPLOADER
+    ========================================================== */
+    window.unwrapPhotoBox = function(idx) {
+      if (unwrappedBoxes[idx]) return;
+      unwrappedBoxes[idx] = true;
+      playSound("chime");
+
+      const box = document.getElementById(`photo-box-${idx}`);
+      const polaroid = document.getElementById(`polaroid-${idx}`);
+
+      const rect = box.getBoundingClientRect();
+      burstConfetti((rect.left + rect.width / 2) / window.innerWidth, (rect.top + rect.height / 2) / window.innerHeight, 55);
+
+      box.classList.add("hidden");
+      polaroid.classList.remove("hidden");
+      polaroid.classList.add("animate-morph");
+      recordActivity(`Unwrapped Starlight Frame #${idx + 1}`);
+    };
+
+    window.triggerPhotoPicker = function() {
+      targetPhotoSlot = null;
+      document.getElementById("photo-uploader").click();
+    };
+
+    window.triggerSinglePhotoPicker = function(slotIdx) {
+      targetPhotoSlot = slotIdx;
+      document.getElementById("photo-uploader").click();
+    };
+
+    window.handlePhotoUpload = function(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+
+      playSound("chime");
+
+      if (targetPhotoSlot !== null) {
+        applyPhotoToSlot(files[0], targetPhotoSlot);
+        showToast(`📸 Photo added to Frame #${targetPhotoSlot + 1}!`);
+        recordActivity(`Added photo to Frame #${targetPhotoSlot + 1}`);
+      } else {
+        files.slice(0, 3).forEach((file, i) => {
+          applyPhotoToSlot(file, i);
+          if (!unwrappedBoxes[i]) unwrapPhotoBox(i);
+        });
+        document.getElementById("upload-btn-label").textContent = "Photos Loaded! ✨";
+        showToast(`📸 ${Math.min(files.length, 3)} photo(s) placed into your constellation!`);
+        recordActivity(`Uploaded ${Math.min(files.length, 3)} photo(s) into memory boxes`);
+      }
+
+      event.target.value = "";
+    };
+
+    function applyPhotoToSlot(file, slotIdx) {
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const img = document.getElementById(`photo-img-${slotIdx}`);
+        const art = document.getElementById(`photo-art-${slotIdx}`);
+        if (img && art) {
+          img.onerror = null;
+          img.src = e.target.result;
+          img.classList.remove("hidden");
+          art.classList.add("hidden");
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    window.continueFromPhotos = function() {
+      const anyOpened = unwrappedBoxes.some(Boolean);
+      if (!anyOpened) {
+        showToast("Tap a star first — opening Star #1 for you! 🌙");
+        unwrapPhotoBox(0);
+        return;
+      }
+      goToStage(4, true);
+    };
+
+    /* =========================================================
+       STAGE 4: APPRECIATION BENTO
+    ========================================================== */
+    const careTitles = ["You see through my dumbness", "Unstoppable explorer", "Kindest heart in space"];
+
+    window.flipCareCard = function(cardEl, idx) {
+      playSound("pop");
+      const front = cardEl.querySelector(".bento-front");
+      const back = cardEl.querySelector(".bento-back");
+      const tag = cardEl.querySelector(".bento-tag");
+
+      if (!flippedCare[idx]) {
+        flippedCare[idx] = true;
+        cardEl.classList.add("flipped");
+        front.classList.add("hidden");
+        back.classList.remove("hidden");
+        tag.textContent = "Revealed ✨";
+        tag.className = "bento-tag text-xs font-bold px-3.5 py-1 rounded-full bg-aurora text-night";
+
+        const r = cardEl.getBoundingClientRect();
+        burstConfetti((r.left + r.width / 2) / window.innerWidth, (r.top + r.height / 2) / window.innerHeight, 35);
+        recordActivity(`Flipped Star Card #${idx + 1}`, { detail: careTitles[idx] });
+      }
+    };
+
+    window.continueFromCare = function() {
+      if (!flippedCare.some(Boolean)) {
+        const first = document.querySelector("#stage-4 .care-bento");
+        if (first) flipCareCard(first, 0);
+        showToast("Tap any card to read your note! 🌌");
+        return;
+      }
+      goToStage(5, true);
+    };
+
+    /* =========================================================
+       STAGE 5: ADVENTURE & BIRTHDAY FUEL METER
+    ========================================================== */
+    window.updateEnergyMeter = function(val) {
+      const v = parseInt(val, 10);
+      latestEnergy = v;
+      const emoji = document.getElementById("mood-emoji");
+      const title = document.getElementById("mood-title");
+      const note = document.getElementById("mood-note");
+
+      if (v <= 35) {
+        emoji.textContent = "🌙";
+        title.textContent = `Fuel at ${v}% — Cozy Stargazing Mode!`;
+        note.textContent = "Tap the adventure boosts below to light up the sky!";
+      } else if (v <= 70) {
+        emoji.textContent = "🏃‍♀️";
+        title.textContent = `Fuel at ${v}% — Ready For The Next Marathon!`;
+        note.textContent = "Strong pace, Ishaa! Keep climbing higher!";
+      } else {
+        emoji.textContent = "🌌";
+        title.textContent = `Fuel at ${v}% — Full Aurora Borealis Magic!`;
+        note.textContent = "Unstoppable explorer energy unlocked! Happy Birthday ✨";
+      }
+
+      recordActivity(`Updated Adventure Fuel to ${v}%`, { energy: v });
+    };
+
+    window.sendCareBoost = function(icon, toastMsg) {
+      playSound("chime");
+      const slider = document.getElementById("energy-slider");
+      const nextVal = Math.min(100, parseInt(slider.value, 10) + 25);
+      slider.value = nextVal;
+      updateEnergyMeter(nextVal);
+      showToast(toastMsg);
+      recordActivity(`Tapped Booster ${icon}`, { detail: toastMsg, energy: nextVal });
+
+      for (let i = 0; i < 6; i++) {
+        const span = document.createElement("span");
+        span.className = "flying-treat";
+        span.textContent = icon;
+        span.style.left = `${20 + Math.random() * 60}vw`;
+        span.style.top = `${55 + Math.random() * 20}vh`;
+        span.style.animationDelay = `${i * 0.08}s`;
+        document.body.appendChild(span);
+        setTimeout(() => span.remove(), 1600);
+      }
+
+      if (nextVal === 100) {
+        burstConfetti(0.5, 0.5, 65);
+      }
+    };
+
+    /* =========================================================
+       STAGE 6: YES-ONLY QUESTION #2 (MORPHING BUTTON)
+    ========================================================== */
+    window.transformNoToYes = function() {
+      if (stage6Morphed) return;
+      stage6Morphed = true;
+      playSound("chime");
+
+      const btn = document.getElementById("morph-no-btn");
+      const hint = document.getElementById("stage6-hint");
+
+      btn.className = "btn-aurora px-8 py-4 rounded-full text-base sm:text-lg cursor-pointer animate-morph";
+      btn.textContent = "Fine, I'll tolerate you forever! ✨";
+      hint.textContent = "Cosmic law: besties stay stuck together 💖";
+      burstConfetti(0.6, 0.6, 55);
+      recordActivity("Tried clicking 'No, you zone out too much' (Auto-morphed to Yes!)");
+    };
+
+    window.handleMorphNoClick = function() {
+      if (!stage6Morphed) {
+        transformNoToYes();
+      } else {
+        recordActivity("Clicked 'Fine, I'll tolerate you forever! ✨'");
+        goToStage(7, true);
+      }
+    };
+
+    /* =========================================================
+       STAGE 7: DIRECT REPLY NOTE SUBMISSION
+    ========================================================== */
+    window.submitAppuuNote = function() {
+      const input = document.getElementById("appuu-reply-input");
+      const val = (input.value || "").trim();
+      if (!val) {
+        showToast("Write a tiny birthday wish first, Ishaa 💌");
+        return;
+      }
+
+      latestTypedReply = val;
+      playSound("chime");
+      burstConfetti(0.5, 0.55, 60);
+      document.getElementById("reply-saved-badge").classList.remove("hidden");
+      showToast("💌 Wish saved! Tap 'Send Summary' on the next page!");
+      recordActivity("Isha wrote a birthday wish/reply!", { replyText: val });
+    };
+
+    /* =========================================================
+       STAGE 8: BIRTHDAY BOARDING PASS & WISH TICKET
+    ========================================================== */
+    window.chooseWish = function(btnEl, wishLabel) {
+      playSound("pop");
+      currentWish = wishLabel;
+      document.getElementById("selected-wish-display").textContent = wishLabel;
+
+      document.querySelectorAll(".wish-chip").forEach((b) => {
+        b.classList.remove("selected");
+        b.classList.add("text-star");
+      });
+      btnEl.classList.add("selected");
+      btnEl.classList.remove("text-star");
+      recordActivity("Selected Birthday Wish", { wish: wishLabel, detail: wishLabel });
+    };
+
+    window.stampWishPass = function() {
+      playSound("chime");
+      burstConfetti(0.5, 0.5, 110);
+      const stamp = document.getElementById("stamp-box");
+      stamp.classList.remove("hidden");
+      stamp.classList.remove("stamp-slam");
+      void stamp.offsetWidth;
+      stamp.classList.add("stamp-slam");
+      showToast("🎆 Isha's Birthday Boarding Pass stamped!");
+      recordActivity("STAMPED BIRTHDAY BOARDING PASS!", { wish: currentWish, detail: `Final Wish: ${currentWish}` });
+    };
+
+    function buildShareMessage() {
+      const replyLine = latestTypedReply ? `\nMy birthday wish/note: "${latestTypedReply}"` : "";
+      return `Hey Bestie! 🌌 I just went through my birthday galaxy website!\n• Adventure Fuel: ${latestEnergy}%\n• Stamped Wish: ${currentWish}${replyLine} ✨`;
+    }
+
+    window.shareSummaryWhatsApp = function() {
+      playSound("pop");
+      const text = encodeURIComponent(buildShareMessage());
+      recordActivity("Clicked Send Summary via WhatsApp");
+      window.open(`https://wa.me/?text=${text}`, "_blank");
+    };
+
+    function copyToClipboardHelper(text, successToast) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(successToast);
+      } catch (e) {
+        showToast("📸 Screenshot your boarding pass & send it over!");
+      }
+      document.body.removeChild(ta);
+    }
+
+    window.copyWishText = function() {
+      playSound("pop");
+      copyToClipboardHelper(buildShareMessage(), "📋 Copied! Paste & send it to redeem your birthday wish!");
+      recordActivity("Copied Summary Text");
+    };
+
+    window.restartJourney = function() {
+      dodgeAttempts = 0;
+      dodgeConverted = false;
+      const dodgeBtn = document.getElementById("dodge-btn");
+      const neverBtn = document.getElementById("never-btn");
+      dodgeBtn.style.transform = "translate(0px, 0px)";
+      neverBtn.style.transform = "scale(1)";
+      dodgeBtn.className = "btn-soft px-7 py-4 rounded-full font-bold text-base sm:text-lg cursor-pointer z-20 transition-transform duration-300";
+      dodgeBtn.textContent = "Nope, I'm too humble!";
+      document.getElementById("dodge-status").textContent = "Try clicking the second button if you can catch it 😜";
+
+      stage6Morphed = false;
+      const morphBtn = document.getElementById("morph-no-btn");
+      morphBtn.className = "btn-soft px-8 py-4 rounded-full font-bold text-base sm:text-lg cursor-pointer";
+      morphBtn.textContent = "No, you zone out too much 😂";
+      document.getElementById("stage6-hint").textContent = "Try tapping the second button if you dare 😜✨";
+
+      recordActivity("Replayed Birthday Galaxy from Start");
+      goToStage(1, true);
+    };
+
+    window.addEventListener("load", () => {
+      syncTopChrome();
+      recordActivity("Opened Isha's Birthday Galaxy Website");
+    });
+  </script>
+</body>
+</html>
